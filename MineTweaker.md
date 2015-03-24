@@ -1,11 +1,11 @@
-In config/Elec's_Mods/Villages you will find the configs you need. The main config file contains a section where you have to define wich config files the mod will read and what files wont get read.
-`# Insert the names for CFG files here [default: [custom1.cfg], [custom2.cfg]]
-S:Filenames <
-custom1.cfg
-custom2.cfg
->`
-Change the filenames to whatever you called your files.
-
+In config/Elec's_Mods/Villages you will find the configs you need. The main config file contains a section where    you have to define wich config files the mod will read and what files wont get read.   
+`# Insert the names for CFG files here [default: [custom1.cfg], [custom2.cfg]]`   
+`S:Filenames <`   
+`custom1.cfg`   
+`custom2.cfg`   
+`>`   
+Change the filenames to whatever you called your files.   
+   
 When you first run your mod, you will crash. This is because the mod generates 2 indential demonstartion files. The problem is, that you then have duplicate villager ID's (See villager ID's like block ID's from 1.6, if they conflict, you crash)
 
 So, to fix the duplicate ID, go to one on the configs, and change the ID.
